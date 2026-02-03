@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
             allow: '/',
             disallow: [],
         },
-        sitemap: 'https://fotosite-nextjs-sec.vercel.app/', // BURAYA VERCEL URL'İNİZİ YAZIN
+        sitemap: 'https://fotosite-nextjs-sec.vercel.app/sitemap.xml',
     }
 }

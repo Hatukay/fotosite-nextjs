@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   title: 'Ajans Fotograf - Profesyonel Fotoğrafçı | Ankara Yenimahalle',
-  description: '20+ yıl deneyimle Ankara Yenimahalle\'de profesyonel fotoğrafçılık. Vesikalık, biyometrik, pasaport, vize fotoğrafı, portre çekimi. Hızlı teslimat, uygun fiyat.',
+  description: '1976\'dan beri Ankara Yenimahalle\'de profesyonel fotoğrafçılık. Vesikalık, biyometrik, pasaport, vize fotoğrafı, portre çekimi. Hızlı teslimat, uygun fiyat.',
   keywords: 'fotoğrafçı ankara, yenimahalle fotoğrafçı, vesikalık fotoğraf ankara, biyometrik fotoğraf, pasaport fotoğrafı, vize fotoğrafı, portre çekimi ankara, ajans fotograf',
   authors: [{ name: 'Ajans Fotograf' }],
   creator: 'Ajans Fotograf',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     url: 'https://fotosite-nextjs-sec.vercel.app/', // BURAYA VERCEL URL'İNİZİ YAZIN
     siteName: 'Ajans Fotograf',
     title: 'Ajans Fotograf - Profesyonel Fotoğrafçı Ankara',
-    description: '20+ yıl deneyimle profesyonel fotoğrafçılık hizmetleri. Vesikalık, biyometrik, portre çekimi.',
+    description: '1976\'dan beri profesyonel fotoğrafçılık hizmetleri. Vesikalık, biyometrik, portre çekimi.',
     images: [
       {
         url: '/images/hero/shop-photo.jpg',
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Ajans Fotograf - Profesyonel Fotoğrafçı',
-    description: 'Ankara Yenimahalle\'de 20+ yıl deneyimle profesyonel fotoğrafçılık hizmetleri.',
+    description: 'Ankara Yenimahalle\'de 1976\'dan beri profesyonel fotoğrafçılık hizmetleri.',
     images: ['/images/hero/shop-photo.jpg'],
   },
 }

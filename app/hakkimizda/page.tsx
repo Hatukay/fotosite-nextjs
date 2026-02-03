@@ -1,6 +1,6 @@
 export const metadata = {
     title: 'Hakkımızda | Ajans Fotograf',
-    description: '20+ yıl deneyim ile Ankara\'da profesyonel fotoğrafçılık hizmeti sunuyoruz.',
+    description: '1976\'dan beri Ankara\'da profesyonel fotoğrafçılık hizmeti sunuyoruz.',
 }
 
 export default function HakkimizdaPage() {
@@ -18,14 +18,14 @@ export default function HakkimizdaPage() {
                         <span className="gradient-text">Hakkımızda</span>
                     </h1>
                     <p className="text-center text-gray-400 text-xl mb-16 max-w-2xl mx-auto">
-                        20 yılı aşkın deneyimimizle sizin için en özel anları yakalıyoruz
+                        1976'dan beri profesyonel deneyimimizle sizin için en özel anları yakalıyoruz
                     </p>
 
                     <div className="space-y-8">
                         {/* Main Story */}
                         <div className="glass-dark rounded-2xl p-10 border border-white/10">
                             <p className="text-2xl text-gray-300 leading-relaxed mb-6 font-light">
-                                <strong className="text-white font-bold bg-gradient-to-r from-red-500 to-amber-500 bg-clip-text text-transparent">Ajans Fotograf</strong> olarak, 20 yılı aşkın süredir Ankara Yenimahalle'de
+                                <strong className="text-white font-bold bg-gradient-to-r from-red-500 to-amber-500 bg-clip-text text-transparent">Ajans Fotograf</strong> olarak, 1976 yılından bu yana Ankara Yenimahalle'de
                                 profesyonel fotoğrafçılık hizmetleri sunuyoruz.
                             </p>
                             <p className="text-lg text-gray-400 leading-relaxed">
@@ -53,7 +53,7 @@ export default function HakkimizdaPage() {
                             </h2>
                             <div className="grid md:grid-cols-2 gap-6">
                                 {[
-                                    { icon: '🏆', title: '20+ Yıl Deneyim', desc: 'Sektörde uzun yıllara dayanan tecrübemizle kaliteli hizmet' },
+                                    { icon: '🏆', title: '1976\'dan Beri', desc: 'Yarım asırlık tecrübemizle sektörün en köklü markası' },
                                     { icon: '⚡', title: 'Hızlı Teslimat', desc: 'Vesikalık ve biyometrik fotoğraflarınız 5-10 dakikada hazır' },
                                     { icon: '📷', title: 'Modern Ekipman', desc: 'En son teknoloji fotoğraf makineleri ve aydınlatma sistemi' },
                                     { icon: '💰', title: 'Uygun Fiyat', desc: 'Kaliteden ödün vermeden rekabetçi fiyatlar' },

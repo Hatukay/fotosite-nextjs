@@ -63,7 +63,7 @@ export default function HizmetlerPage() {
                         <span className="gradient-text">Hizmetlerimiz</span>
                     </h1>
                     <p className="text-center text-gray-400 text-xl mb-16 max-w-3xl mx-auto">
-                        20 yılı aşkın deneyimimizle sunduğumuz profesyonel fotoğrafçılık hizmetleri
+                        1976'dan beri profesyonel deneyimimizle sunduğumuz fotoğrafçılık hizmetleri
                     </p>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

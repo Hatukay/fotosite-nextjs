@@ -110,7 +110,7 @@ export default function Footer() {
                         &copy; {new Date().getFullYear()} <span className="font-bold bg-gradient-to-r from-red-500 to-amber-500 bg-clip-text text-transparent">Ajans Fotograf</span>. Tüm hakları saklıdır.
                     </p>
                     <p className="text-gray-500 text-sm mt-2">
-                        ⭐ 20+ yıl deneyimle profesyonel fotoğrafçılık hizmetleri
+                        ⭐ 1976'dan beri profesyonel fotoğraf hizmetleri
                     </p>
                 </div>
             </div>

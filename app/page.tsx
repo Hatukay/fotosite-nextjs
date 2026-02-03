@@ -43,7 +43,7 @@ export default function HomePage() {
 
   const stats = [
     { value: '500+', label: 'Mutlu Müşteri', icon: '😊', color: 'from-blue-500 to-cyan-500' },
-    { value: '20+', label: 'Yıl Deneyim', icon: '⭐', color: 'from-amber-500 to-orange-500' },
+    { value: '1976', label: 'Yılından Beri', icon: '⭐', color: 'from-amber-500 to-orange-500' },
     { value: '1000+', label: 'Tamamlanan Proje', icon: '📸', color: 'from-purple-500 to-pink-500' },
   ]
 
@@ -70,7 +70,7 @@ export default function HomePage() {
           <div className="animate-fadeInUp">
             <div className="inline-block mb-4">
               <span className="px-4 py-2 bg-gradient-to-r from-red-600 to-amber-600 text-white text-sm font-bold rounded-full neon-red">
-                ⭐ 20+ YIL DENEYİM
+                ⭐ 1976'DAN BERİ HİZMETİNİZDEYİZ
               </span>
             </div>
 
@@ -144,7 +144,7 @@ export default function HomePage() {
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-red-600 to-amber-600 mx-auto mb-10"></div>
           <p className="text-2xl text-gray-300 leading-relaxed mb-6 font-light">
-            <strong className="text-white font-bold">20 yılı aşkın deneyimimizle</strong>, sizin için en özel anları yakalıyoruz.
+            <strong className="text-white font-bold">1976'dan beri profesyonel deneyimimizle</strong>, sizin için en özel anları yakalıyoruz.
           </p>
           <p className="text-lg text-gray-400 leading-relaxed">
             Modern ekipmanlarımız ve yaratıcı vizyonumuzla, her projeye özel yaklaşım sergiliyoruz.
