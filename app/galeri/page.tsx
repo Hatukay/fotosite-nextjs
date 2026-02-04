@@ -8,21 +8,21 @@ export default function GaleriPage() {
     const [currentImage, setCurrentImage] = useState(0)
 
     const images = [
-        '/images/gallery/DSC_0051.JPG',
-        '/images/gallery/DSC_0062 copy.jpg',
-        '/images/gallery/IMG_5493 copy.jpg',
-        '/images/gallery/IMG_5507 copy.jpg',
-        '/images/gallery/IMG_5523.JPG',
-        '/images/gallery/kaan copy.jpg',
-        '/images/gallery/kaan.jpg',
-        '/images/gallery/MEHMET KOYUNCU.jpg',
-        '/images/gallery/WhatsApp Görsel 2025-08-29 saat 14.59.48_07991fb8.jpg',
-        '/images/gallery/WhatsApp Görsel 2025-08-29 saat 14.59.48_3028e1cd.jpg',
-        '/images/gallery/WhatsApp Görsel 2025-08-29 saat 14.59.48_48295bd8.jpg',
-        '/images/gallery/WhatsApp Görsel 2025-08-29 saat 14.59.48_901ee219.jpg',
-        '/images/gallery/WhatsApp Görsel 2025-08-29 saat 14.59.49_3a774776.jpg',
-        '/images/gallery/WhatsApp Görsel 2025-08-29 saat 14.59.49_9759fb38.jpg',
-        '/images/gallery/WhatsApp Görsel 2025-08-29 saat 14.59.49_d5e1a047.jpg',
+        { src: '/images/gallery/DSC_0051.JPG', alt: 'Profesyonel portre fotoğraf çekimi örneği - Ajans Fotoğraf' },
+        { src: '/images/gallery/DSC_0062 copy.jpg', alt: 'Mezuniyet fotoğrafı çalışması - Ankara' },
+        { src: '/images/gallery/IMG_5493 copy.jpg', alt: 'Aile fotoğrafı çekimi örneği - Ajans Fotoğraf' },
+        { src: '/images/gallery/IMG_5507 copy.jpg', alt: 'Stüdyo portre çekimi - Yenimahalle' },
+        { src: '/images/gallery/IMG_5523.JPG', alt: 'Özel gün fotoğrafı çekimi örneği' },
+        { src: '/images/gallery/kaan copy.jpg', alt: 'Erkek portre fotoğrafı - Profesyonel çekim' },
+        { src: '/images/gallery/kaan.jpg', alt: 'Profesyonel erkek portresi - Ajans Fotoğraf' },
+        { src: '/images/gallery/MEHMET KOYUNCU.jpg', alt: 'Vesikalık fotoğraf çekimi örneği - Ankara' },
+        { src: '/images/gallery/WhatsApp Görsel 2025-08-29 saat 14.59.48_07991fb8.jpg', alt: 'Profesyonel fotoğraf çekimi - Ajans Fotoğraf portföyü' },
+        { src: '/images/gallery/WhatsApp Görsel 2025-08-29 saat 14.59.48_3028e1cd.jpg', alt: 'Fotoğraf stüdyosunda çekim örneği' },
+        { src: '/images/gallery/WhatsApp Görsel 2025-08-29 saat 14.59.48_48295bd8.jpg', alt: 'Ankara fotoğrafçı çalışması - Ajans Fotoğraf' },
+        { src: '/images/gallery/WhatsApp Görsel 2025-08-29 saat 14.59.48_901ee219.jpg', alt: 'Ajans Fotoğraf portföy örneği - Yenimahalle' },
+        { src: '/images/gallery/WhatsApp Görsel 2025-08-29 saat 14.59.49_3a774776.jpg', alt: 'Fotoğrafçılık hizmeti örneği - Ankara' },
+        { src: '/images/gallery/WhatsApp Görsel 2025-08-29 saat 14.59.49_9759fb38.jpg', alt: 'Profesyonel portre çekim örneği' },
+        { src: '/images/gallery/WhatsApp Görsel 2025-08-29 saat 14.59.49_d5e1a047.jpg', alt: 'Ankara Yenimahalle fotoğrafçı - Ajans Fotoğraf' },
     ]
 
     const openLightbox = (index: number) => {
@@ -60,8 +60,8 @@ export default function GaleriPage() {
                                 className="relative aspect-square cursor-pointer overflow-hidden rounded-2xl group border border-white/10"
                             >
                                 <Image
-                                    src={image}
-                                    alt={`Gallery ${index + 1}`}
+                                    src={image.src}
+                                    alt={image.alt}
                                     fill
                                     className="object-cover group-hover:scale-110 transition-transform duration-700"
                                 />
@@ -117,8 +117,8 @@ export default function GaleriPage() {
 
                             <div className="relative max-w-6xl max-h-[90vh] w-full" onClick={(e) => e.stopPropagation()}>
                                 <Image
-                                    src={images[currentImage]}
-                                    alt={`Gallery ${currentImage + 1}`}
+                                    src={images[currentImage].src}
+                                    alt={images[currentImage].alt}
                                     width={1600}
                                     height={1200}
                                     className="object-contain max-h-[90vh] w-full rounded-2xl shadow-2xl neon-red"

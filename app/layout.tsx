@@ -7,6 +7,8 @@ import Footer from '@/components/layout/Footer'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://ajansfotograf.com'),
+
   title: 'Ajans Fotograf - Profesyonel Fotoğrafçı | Ankara Yenimahalle',
   description: '1976\'dan beri Ankara Yenimahalle\'de profesyonel fotoğrafçılık. Vesikalık, biyometrik, pasaport, vize fotoğrafı, portre çekimi. Hızlı teslimat, uygun fiyat.',
   keywords: 'fotoğrafçı ankara, yenimahalle fotoğrafçı, vesikalık fotoğraf ankara, biyometrik fotoğraf, pasaport fotoğrafı, vize fotoğrafı, portre çekimi ankara, ajans fotograf',
@@ -27,7 +29,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'tr_TR',
-    url: 'https://fotosite-nextjs-sec.vercel.app/', // BURAYA VERCEL URL'İNİZİ YAZIN
+    url: 'https://ajansfotograf.com',
     siteName: 'Ajans Fotograf',
     title: 'Ajans Fotograf - Profesyonel Fotoğrafçı Ankara',
     description: '1976\'dan beri profesyonel fotoğrafçılık hizmetleri. Vesikalık, biyometrik, portre çekimi.',
@@ -48,6 +50,47 @@ export const metadata: Metadata = {
   },
 }
 
+// JSON-LD Structured Data for Google
+function JsonLd() {
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": "https://ajansfotograf.com/#organization",
+    "name": "Ajans Fotoğraf",
+    "image": "https://ajansfotograf.com/images/hero/shop-photo.jpg",
+    "description": "Ankara Yenimahalle'de profesyonel fotoğrafçılık, vesikalık, düğün ve dış çekim hizmetleri.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Varlık Mahallesi, Yarımca Sokak No:33",
+      "addressLocality": "Yenimahalle",
+      "addressRegion": "Ankara",
+      "postalCode": "06170",
+      "addressCountry": "TR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "39.9599",
+      "longitude": "32.8574"
+    },
+    "url": "https://ajansfotograf.com",
+    "telephone": "+905362928320",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "07:30",
+        "closes": "19:30"
+      }
+    ]
+  }
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+    />
+  )
+}
 
 export default function RootLayout({
   children,
@@ -56,6 +99,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="tr">
+      <head>
+        <JsonLd />
+      </head>
       <body className={inter.className}>
         <Navbar />
         <main>{children}</main>

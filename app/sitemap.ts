@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = 'https://fotosite-nextjs-sec.vercel.app/' // BURAYA VERCEL URL'İNİZİ YAZIN
+    const baseUrl = 'https://ajansfotograf.com'
 
     return [
         {
